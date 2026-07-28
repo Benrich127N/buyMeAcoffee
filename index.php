@@ -1,11 +1,8 @@
 <?php
 
-function printArray($arr)
-{
-  foreach ($arr as $element) {
-    echo $element . "";
-  }
-}
+$i = 1;
 
-$number = array(1, 2, 3, 4, 5);
-printArray($number);
+while($i < 6){
+echo $i;
+$i++;
+}

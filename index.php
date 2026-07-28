@@ -1,8 +1,8 @@
 <?php
 
-function printArray($arr) {
-  foreach ($arr as $element)
+function printArray($arr)
 {
-  echo $ele
-}
+  foreach ($arr as $element) {
+    echo $element . "";
+  }
 }
